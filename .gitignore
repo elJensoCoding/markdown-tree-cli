@@ -1,0 +1,18 @@
+# Virtual env
+venv/
+.env/
+.venv/
+
+# Python junk
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
